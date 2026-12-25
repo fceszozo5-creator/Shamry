@@ -19,8 +19,9 @@
         "password": "12345111",
         "expirydate": "31-12-2026",
         "Allowoffline": false
-    }
-]
+    },
+     {
+      
         "device_id": "def86e9b29034e5d",
         "username": "omda",
         "password": "12345111",
